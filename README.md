@@ -37,7 +37,7 @@ This includes:
 
 ## Related Repository
 This project is based on the legacy Delphi code from:  
-[SampleDelphiApp](../SampleDelphiApp)
+[SampleDelphiApp](../rupaliraut-muc/SampleDelphiApp)
 
 ## License
 This project follows the licensing defined in the repository.  
